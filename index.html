@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Runtime Failure Intelligence for Robots</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Animated Glow Background */
+body::before {
+    content: "";
+    position: fixed;
+    width: 1000px;
+    height: 1000px;
+    background: radial-gradient(circle, rgba(59,130,246,0.35) 0%, transparent 70%);
+    top: -300px;
+    right: -300px;
+    animation: floatGlow 12s ease-in-out infinite alternate;
+    z-index: -1;
+}
+
+@keyframes floatGlow {
+    from { transform: translate(0,0); }
+    to { transform: translate(-80px,80px); }
+}
+
+/* HERO */
+header {
+    text-align: center;
+    padding: 140px 20px 120px 20px;
+}
+
+header h1 {
+    font-size: 52px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #60a5fa, #3b82f6, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+}
+
+header p {
+    max-width: 720px;
+    margin: auto;
+    font-size: 19px;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 16px 36px;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(37,99,235,0.5);
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 20px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* FEATURE GRID */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    backdrop-filter: blur(15px);
+    background: rgba(30,41,59,0.6);
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border: 1px solid rgba(96,165,250,0.4);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #60a5fa;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+    margin-top: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul li {
+    margin-bottom: 14px;
+    padding-left: 28px;
+    position: relative;
+    font-size: 17px;
+}
+
+ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #3b82f6;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 120px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    header h1 {
+        font-size: 36px;
+    }
+    section h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Reduce Robot Downtime.<br>Get Failure Intelligence.</h1>
+    <p>
+        Continuous runtime monitoring for deployed robots.
+        Detect production issues early. Diagnose incidents faster.
+        Improve fleet uptime with structured operational insights.
+    </p>
+    <a href="#pilot" class="btn">Apply for Pilot Inspection</a>
+</header>
+
+<section>
+    <h2>The Problem</h2>
+    <p style="text-align:center; max-width:820px; margin:auto;">
+        Field failures are expensive. Engineers spend hours digging through logs,
+        tracing sensor dropouts, analyzing restart behavior, and correlating system events.
+        Most fleets lack structured failure intelligence and operational visibility.
+    </p>
+</section>
+
+<section>
+    <h2>What We Monitor</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Emergency Stops</h3>
+            <p>Latency trends, restart validation, unsafe state detection.</p>
+        </div>
+        <div class="card">
+            <h3>Sensor Health</h3>
+            <p>Dropouts, stale frames, degraded perception performance.</p>
+        </div>
+        <div class="card">
+            <h3>Communication</h3>
+            <p>Network instability, teleop latency, link loss events.</p>
+        </div>
+        <div class="card">
+            <h3>Failure Correlation</h3>
+            <p>Structured reconstruction of production incidents across fleet.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>What You Get</h2>
+    <ul>
+        <li>Fleet reliability visibility</li>
+        <li>Structured failure timeline breakdown</li>
+        <li>Recurring issue detection</li>
+        <li>Operational trend insights</li>
+        <li>Faster root cause identification</li>
+    </ul>
+</section>
+
+<section id="pilot">
+    <h2>Early Access Pilot</h2>
+    <div style="text-align:center; margin-top:50px;">
+        <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdWbRHR2hHDdHFy6DYtybLJPd-hXdZSWc9u-GOw4ONFxa4sSQ/viewform"
+            target="_blank"
+            class="btn">
+            Apply for Pilot Inspection
+        </a>
+    </div>
+</section>
+
+
+</body>
+</html>
